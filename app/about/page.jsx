@@ -26,21 +26,27 @@ export default function About() {
         </Link>
 
         <nav className="flex items-center gap-6 md:gap-10 font-sans text-sm md:text-base text-ink/80 tracking-wide">
-          <Link href="/#work" className="hover:text-oxford transition-colors duration-200">
-            Case Studies
-          </Link>
-          <Link href="/about" className="text-oxford font-medium border-b border-oxford pb-0.5">
-            About
-          </Link>
-          <a 
-            href="/resume.pdf" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="hover:text-oxford transition-colors duration-200"
-          >
-            Resume
-          </a>
-        </nav>
+  <a 
+    href="/#work" 
+    className="hover:text-bluebell hover:underline underline-offset-8 decoration-2 focus-visible:text-bluebell focus-visible:outline-2 focus-visible:outline-bluebell focus-visible:outline-offset-4 transition-colors duration-200 font-medium"
+  >
+    Case Studies
+  </a>
+  <a 
+    href="/about" 
+    className="text-bluebell underline underline-offset-8 decoration-2 focus-visible:outline-2 focus-visible:outline-bluebell focus-visible:outline-offset-4 font-semibold"
+  >
+    About
+  </a>
+  <a 
+    href="/resume.pdf" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    className="hover:text-bluebell hover:underline underline-offset-8 decoration-2 focus-visible:text-bluebell focus-visible:outline-2 focus-visible:outline-bluebell focus-visible:outline-offset-4 transition-colors duration-200 font-medium"
+  >
+    Resume
+  </a>
+</nav>
       </header>
 
       {/* MAIN ABOUT CONTENT */}
@@ -71,14 +77,14 @@ export default function About() {
               </p>
 
               <p className="pt-2 font-normal text-oxford">
-                I love meeting new people, so feel free to connect!
+                I would love to chat with you!
               </p>
             </div>
 
             {/* CALL TO ACTION BUTTONS */}
             <div className="pt-4 flex flex-wrap items-center gap-4 font-mono text-xs">
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/harsheta/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 bg-oxford text-platinum rounded-sm hover:bg-bluebell transition-all duration-200 font-medium flex items-center gap-2 shadow-xs"
@@ -109,7 +115,7 @@ export default function About() {
               {/* MAIN FOREGROUND CIRCULAR PORTRAIT */}
               <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-platinum bg-platinum shadow-md z-10">
                 <img 
-                  src={getImg('/images/about-portrait.jpg')} 
+                  src={getImg('/images/headshot.jpeg')} 
                   alt="Harsheta Cavale" 
                   className="w-full h-full object-cover"
                   onError={(e) => {

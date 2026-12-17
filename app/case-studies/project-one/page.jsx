@@ -10,18 +10,19 @@ export default function DeltaVCaseStudy() {
       
       {/* NAVIGATION HEADER */}
       <nav className="sticky top-0 z-50 backdrop-blur-md bg-platinum/80 border-b border-oxford/10 px-6 py-5">
-        <div className="max-w-6xl mx-auto flex justify-between items-center">
-          <Link 
-            href="#work" 
-            className="text-xs font-mono text-oxford/70 hover:text-bluebell transition-colors flex items-center gap-2 tracking-wider uppercase font-medium"
-          >
-            ←
-          </Link>
-          <span className="text-xs font-mono text-dusty uppercase tracking-widest hidden sm:inline">
-            DeltaV Enterprise Explorer
-          </span>
-        </div>
-      </nav>
+  <div className="flex items-center justify-between">
+    <Link 
+      href="/#work"
+      className="inline-flex items-center gap-2 text-xs font-mono text-oxford/80 hover:text-bluebell transition-colors duration-200 cursor-pointer"
+    >
+      <span className="text-base">←</span>
+      <span>Back</span>
+    </Link>
+    <span className="text-xs font-mono text-dusty uppercase tracking-widest hidden sm:inline">
+      DeltaV Enterprise Explorer
+    </span>
+  </div>
+</nav>
 
       <main className="max-w-6xl mx-auto px-6 pt-16 space-y-24">
         
@@ -41,7 +42,7 @@ export default function DeltaVCaseStudy() {
           </h1>
           
           <p className="text-xl md:text-2xl text-ink/80 font-light max-w-3xl leading-relaxed">
-            Unifying global industrial automation data into a single discovery engine.
+            Unifying global industrial automation data into a cloud based application 
           </p>
 
           {/* METRICS & CONTEXT BAR */}
@@ -61,15 +62,17 @@ export default function DeltaVCaseStudy() {
           </div>
 
           {/* HERO IMAGE */}
-          <div className="pt-6">
-            <div className="max-w-3xl mx-auto rounded-sm border border-oxford/10 bg-white overflow-hidden shadow-sm p-2">
-              <img 
-                src={getImg('/images/slide-1-hero.png')} 
-                alt="DeltaV Enterprise Explorer Overview" 
-                className="w-full h-auto max-h-80 object-contain rounded-xs"
-              />
-            </div>
-          </div>
+          <div className="my-8 max-w-5xl mx-auto">
+  <div className="bg-white rounded-md overflow-hidden border border-oxford/10 p-3 sm:p-5 shadow-xs">
+    <div className="rounded-xs overflow-hidden border border-oxford/10 bg-platinum/20">
+      <img 
+        src={getImg('/images/case-studies/project-one/slide-1-hero.png')}
+        alt="DeltaV Enterprise Explorer Interface" 
+        className="w-full h-auto object-cover"
+      />
+    </div>
+  </div>
+</div>
         </header>
 
         {/* OVERVIEW */}
@@ -164,13 +167,13 @@ export default function DeltaVCaseStudy() {
               </div>
             </div>
 
-            <div className="max-w-2xl mx-auto rounded-sm border border-oxford/10 bg-white p-2 shadow-xs">
-              <img 
-                src={getImg('/images/slide-6-browse.png')} 
-                alt="Split-pane navigation workflow" 
-                className="w-full h-auto max-h-72 object-contain rounded-xs"
-              />
-            </div>
+            <div className="w-fit bg-platinum/50 rounded-md overflow-hidden relative border border-oxford/10">
+  <img 
+    src={getImg('/images/case-studies/project-one/browse.png')}
+    alt="DeltaV Enterprise Explorer Preview"
+    className="block w-full h-auto object-contain"
+  />
+</div>
           </div>
 
           {/* WORKFLOW 02: COMPARE */}
@@ -200,7 +203,7 @@ export default function DeltaVCaseStudy() {
 
             <div className="max-w-2xl mx-auto rounded-sm border border-oxford/10 bg-white p-2 shadow-xs">
               <img 
-                src={getImg('/images/slide-7-compare.png')} 
+                src={getImg('/images/case-studies/project-one/compare.png')} 
                 alt="Parameter diffing workspace workflow" 
                 className="w-full h-auto max-h-72 object-contain rounded-xs"
               />
@@ -234,7 +237,7 @@ export default function DeltaVCaseStudy() {
 
             <div className="max-w-2xl mx-auto rounded-sm border border-oxford/10 bg-white p-2 shadow-xs">
               <img 
-                src={getImg('/images/slide-8-search.png')} 
+                src={getImg('/images/case-studies/project-one/advancedsearch.png')} 
                 alt="Faceted query builder workflow" 
                 className="w-full h-auto max-h-72 object-contain rounded-xs"
               />
