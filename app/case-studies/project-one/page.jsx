@@ -4,25 +4,39 @@ import Link from 'next/link';
 // Path helper for root static export
 const getImg = (path) => path;
 
+function CaseStudyImage({ src, alt }) {
+    return (
+      <div className="w-full max-w-5xl mx-auto my-8">
+        <div className="overflow-hidden rounded-md border border-oxford/10">
+          <img
+            src={getImg(src)}
+            alt={alt}
+            className="block w-full h-auto"
+          />
+        </div>
+      </div>
+    );
+  }
+
 export default function DeltaVCaseStudy() {
   return (
     <div className="min-h-screen bg-platinum text-ink font-sans antialiased selection:bg-oxford selection:text-platinum pb-32">
       
       {/* NAVIGATION HEADER */}
       <nav className="sticky top-0 z-50 backdrop-blur-md bg-platinum/80 border-b border-oxford/10 px-6 py-5">
-  <div className="flex items-center justify-between">
-    <Link 
-      href="/#work"
-      className="inline-flex items-center gap-2 text-xs font-mono text-oxford/80 hover:text-bluebell transition-colors duration-200 cursor-pointer"
-    >
-      <span className="text-base">←</span>
-      <span>Back</span>
-    </Link>
-    <span className="text-xs font-mono text-dusty uppercase tracking-widest hidden sm:inline">
-      DeltaV Enterprise Explorer
-    </span>
-  </div>
-</nav>
+        <div className="flex items-center justify-between">
+          <Link 
+            href="/#work"
+            className="inline-flex items-center gap-2 text-xs font-mono text-oxford/80 hover:text-bluebell transition-colors duration-200 cursor-pointer"
+          >
+            <span className="text-base">←</span>
+            <span>Back</span>
+          </Link>
+          <span className="text-xs font-mono text-dusty uppercase tracking-widest hidden sm:inline">
+            DeltaV Enterprise Explorer
+          </span>
+        </div>
+      </nav>
 
       <main className="max-w-6xl mx-auto px-6 pt-16 space-y-24">
         
@@ -62,17 +76,11 @@ export default function DeltaVCaseStudy() {
           </div>
 
           {/* HERO IMAGE */}
-          <div className="my-8 max-w-5xl mx-auto">
-  <div className="bg-white rounded-md overflow-hidden border border-oxford/10 p-3 sm:p-5 shadow-xs">
-    <div className="rounded-xs overflow-hidden border border-oxford/10 bg-platinum/20">
-      <img 
-        src={getImg('/images/case-studies/project-one/slide-1-hero.png')}
-        alt="DeltaV Enterprise Explorer Interface" 
-        className="w-full h-auto object-cover"
-      />
-    </div>
-  </div>
-</div>
+          <CaseStudyImage
+            src="/images/case-studies/project-one/hero.png"
+            alt="DeltaV Enterprise Explorer Interface"
+            maxWidthClass="max-w-5xl"
+          />
         </header>
 
         {/* OVERVIEW */}
@@ -143,38 +151,76 @@ export default function DeltaVCaseStudy() {
           </div>
 
           {/* WORKFLOW 01: BROWSE */}
-          <div className="space-y-6">
-            <div className="space-y-1">
-              <span className="text-xs font-mono text-bluebell font-semibold uppercase tracking-wider">01 / Workflow</span>
-              <h3 className="text-xl font-medium text-oxford">
-                Spatial Browsing & Asset Exploration
-              </h3>
-              <p className="text-xs font-mono text-dusty">Translating Deep Folder Hierarchies into Fluid Web Navigation</p>
-            </div>
+<div className="space-y-6">
+  <div className="space-y-1">
+    <span className="text-xs font-mono text-bluebell font-semibold uppercase tracking-wider">01 / Workflow</span>
+    <h3 className="text-xl font-medium text-oxford">
+      Spatial Browsing & Asset Exploration
+    </h3>
+    <p className="text-xs font-mono text-dusty">Translating Deep Folder Hierarchies into Fluid Web Navigation</p>
+  </div>
 
-            <div className="grid md:grid-cols-2 gap-4 text-xs">
-              <div className="p-4 bg-white border border-oxford/10 rounded-sm space-y-1 shadow-xs">
-                <span className="font-mono text-oxford uppercase font-semibold block">The Problem</span>
-                <p className="text-ink/80 leading-relaxed">
-                  Engineers frequently lost their spatial orientation when navigating deep database trees, resulting in dozens of open windows and tedious back-and-forth toggling.
-                </p>
-              </div>
-              <div className="p-4 bg-white border border-oxford/10 rounded-sm space-y-1 shadow-xs">
-                <span className="font-mono text-oxford uppercase font-semibold block">The Design Approach</span>
-                <p className="text-ink/80 leading-relaxed">
-                  I designed a split-pane navigation system paired with progressive breadcrumb trails. By anchoring high-level plant topology on the left while rendering detailed parameter views on the right, engineers traverse nested assets without losing context.
-                </p>
-              </div>
-            </div>
+  <div className="grid md:grid-cols-2 gap-4 text-xs">
+    <div className="p-4 bg-white border border-oxford/10 rounded-sm space-y-1 shadow-xs">
+      <span className="font-mono text-oxford uppercase font-semibold block">The Problem</span>
+      <p className="text-ink/80 leading-relaxed">
+        Engineers frequently lost their spatial orientation when navigating deep database trees, resulting in dozens of open windows and tedious back-and-forth toggling.
+      </p>
+    </div>
+    <div className="p-4 bg-white border border-oxford/10 rounded-sm space-y-1 shadow-xs">
+      <span className="font-mono text-oxford uppercase font-semibold block">The Design Approach</span>
+      <p className="text-ink/80 leading-relaxed">
+        I designed a split-pane navigation system paired with progressive breadcrumb trails. By anchoring high-level plant topology on the left while rendering detailed parameter views on the right, engineers traverse nested assets without losing context.
+      </p>
+    </div>
+  </div>
 
-            <div className="w-fit bg-platinum/50 rounded-md overflow-hidden relative border border-oxford/10">
-  <img 
-    src={getImg('/images/case-studies/project-one/browse.png')}
-    alt="DeltaV Enterprise Explorer Preview"
-    className="block w-full h-auto object-contain"
-  />
+  {/* LEGACY -> MODERN COMPARISON WITH ARROW */}
+  <div className="w-full max-w-5xl mx-auto my-8">
+    <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-4">
+      
+      {/* Legacy Image */}
+      <div className="space-y-2">
+        <span className="text-xs font-mono text-dusty uppercase tracking-wider block">
+          Legacy
+        </span>
+        <div className="overflow-hidden rounded-md border border-oxford/10 bg-platinum/40 shadow-xs">
+          <img
+            src={getImg('/images/case-studies/project-one/legacybrowse.png')}
+            alt="Legacy folder hierarchy and browsing workflow"
+            className="block w-full h-auto"
+          />
+        </div>
+      </div>
+
+      {/* Directional Arrow */}
+      <div className="flex items-center justify-center py-1 md:py-0 md:pt-6">
+        <span
+          aria-hidden="true"
+          className="font-mono text-lg md:text-xl text-bluebell select-none"
+        >
+          <span className="hidden md:inline">→</span>
+          <span className="md:hidden">↓</span>
+        </span>
+      </div>
+
+      {/* Modern Solution Image */}
+      <div className="space-y-2">
+        <span className="text-xs font-mono text-bluebell font-semibold uppercase tracking-wider block">
+          Modern Solution
+        </span>
+        <div className="overflow-hidden rounded-md border border-oxford/10 bg-platinum/40 shadow-xs">
+          <img
+            src={getImg('/images/case-studies/project-one/browse.png')}
+            alt="Modern DeltaV Enterprise Explorer split-pane browsing workflow"
+            className="block w-full h-auto"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
 </div>
-          </div>
 
           {/* WORKFLOW 02: COMPARE */}
           <div className="space-y-6 pt-10 border-t border-oxford/10">
@@ -201,13 +247,11 @@ export default function DeltaVCaseStudy() {
               </div>
             </div>
 
-            <div className="max-w-2xl mx-auto rounded-sm border border-oxford/10 bg-white p-2 shadow-xs">
-              <img 
-                src={getImg('/images/case-studies/project-one/compare.png')} 
-                alt="Parameter diffing workspace workflow" 
-                className="w-full h-auto max-h-72 object-contain rounded-xs"
-              />
-            </div>
+            <CaseStudyImage
+              src="/images/case-studies/project-one/compare.png"
+              alt="Parameter diffing workspace workflow"
+              maxWidthClass="max-w-4xl"
+            />
           </div>
 
           {/* WORKFLOW 03: ADVANCED SEARCH */}
@@ -235,13 +279,11 @@ export default function DeltaVCaseStudy() {
               </div>
             </div>
 
-            <div className="max-w-2xl mx-auto rounded-sm border border-oxford/10 bg-white p-2 shadow-xs">
-              <img 
-                src={getImg('/images/case-studies/project-one/advancedsearch.png')} 
-                alt="Faceted query builder workflow" 
-                className="w-full h-auto max-h-72 object-contain rounded-xs"
-              />
-            </div>
+            <CaseStudyImage
+              src="/images/case-studies/project-one/advancedsearch.png"
+              alt="Faceted query builder workflow"
+              maxWidthClass="max-w-4xl"
+            />
           </div>
         </section>
 
