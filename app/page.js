@@ -181,11 +181,7 @@ export default function Home() {
             <h2 className="text-xs font-mono text-dusty uppercase tracking-widest">
               Case Studies
             </h2>
-            {!isUnlocked && (
-              <span className="text-xs font-mono text-dusty">
-                Password protected
-              </span>
-            )}
+            {!isUnlocked}
           </div>
 
           <div className="divide-y divide-oxford/15">
